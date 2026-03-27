@@ -1,6 +1,3 @@
-# portfolio-dev
-Portfólio Dev desenvolvido em HTML e CSS como desafio prático do curso Fullstack da Rocketseat. Apresenta perfil profissional, tecnologias utilizadas e projetos em destaque, com foco em layout moderno, organização visual e boas práticas de desenvolvimento.
-
 Portfólio Dev
 
 Projeto desenvolvido como desafio prático do curso Fullstack da Rocketseat, com o objetivo de aplicar conceitos modernos de HTML e CSS na construção de uma página de portfólio para desenvolvedor.
