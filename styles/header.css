@@ -1,0 +1,38 @@
+/* o elemento com classe bg-image que tenha filho com id hero */
+.bg-image:has(#hero) {
+    background-image: url(../assets/Background_Intro.png);
+    padding-block: 120px 57px;
+}
+
+#avatar {
+    width: 176px;
+    height: 176px;
+    object-fit: cover;
+    margin-bottom: 56px;
+}
+
+#hero h1 {
+    margin-block: 8px 20px;
+}
+
+#hero p:nth-child(4) {
+    max-width: 680px;
+    color: var(--color-gray-300);
+}
+
+.technologies {
+    margin-block: 80px 94px;
+    li a {
+        display: flex;
+        align-items: center;
+        gap: 8px;
+        padding: 8px 16px;
+        background-color: var(--color-gray-400);
+        border-radius: 999px;
+        font: var(--text-md);
+    }
+}
+
+#hero button {
+    margin-bottom: 57px;
+}

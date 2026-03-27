@@ -1,0 +1,33 @@
+.bg-image {
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+}
+
+.container {
+    padding-inline: 77px;
+    margin-inline: auto;
+}
+
+.flex-row {
+    display: flex;
+    flex-direction: row;
+}
+
+.flex-column {
+    display: flex;
+    flex-direction: column;
+}
+
+.aling-center {
+    align-items: center;
+}
+
+.gap-16 {
+    gap: 16px;
+}
+
+.flex-wrap {
+    flex-wrap: wrap;
+    justify-content: center;
+}

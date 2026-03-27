@@ -29,3 +29,48 @@
     --text-md: 400 16px/140% var(--font-family-mavenPro);
     --text-sm: 400 14px/140% var(--font-family-mavenPro);
 }
+
+body {
+    background-color: var(--color-gray-500);
+    font: var(--text-sm);
+    color: var(--color-gray-200);
+}
+
+h1 {
+    font: var(--text-title-lg);
+    color: var(--color-gray-100);
+    text-align: center;
+}
+h2 {
+    font: var(--text-title-md);
+}
+h3 {
+    font: var(--text-title-sm);
+}
+.text-subtitle {
+    font: var(--text-subtitle);
+}
+.text-md {
+    font: var(--text-md);
+}
+.text-sm {
+    font: var(--text-sm);
+}
+strong {
+    all: unset;
+    color: var(--color-red);
+}
+
+li {
+    list-style: none;
+}
+
+a {
+    text-decoration: none;
+    color: inherit;
+}
+
+button {
+    all: unset;
+    cursor: pointer;
+}
