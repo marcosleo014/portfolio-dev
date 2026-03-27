@@ -7,6 +7,7 @@
 .container {
     padding-inline: 77px;
     margin-inline: auto;
+    max-width: 1280px;
 }
 
 .flex-row {
@@ -23,6 +24,9 @@
     align-items: center;
 }
 
+.gap-8 {
+    gap: 8px;
+}
 .gap-16 {
     gap: 16px;
 }

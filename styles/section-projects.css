@@ -1,0 +1,26 @@
+#projects>div {
+    justify-content: center;
+    gap: 36px;
+    margin-block: 56px 144px;
+}
+
+.card {
+    background-color: var(--color-gray-400);
+    border-radius: 12px;
+    width: 330px;
+    height: 280px;
+    padding: 12px;
+    h3 {
+        margin: 20px 8px 8px;
+    }
+    p {
+        margin-left: 8px;
+    }
+}
+
+#projects img {
+    height: 156px;
+    width: 306px;
+    object-fit: cover;
+    border-radius: 8px;
+}

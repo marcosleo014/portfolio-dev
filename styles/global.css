@@ -40,12 +40,16 @@ h1 {
     font: var(--text-title-lg);
     color: var(--color-gray-100);
     text-align: center;
+    /* position: sticky;
+    top: 100px; */
 }
 h2 {
     font: var(--text-title-md);
+    color: var(--color-gray-100);
 }
 h3 {
     font: var(--text-title-sm);
+    color: var(--color-gray-100);
 }
 .text-subtitle {
     font: var(--text-subtitle);
