@@ -1,0 +1,17 @@
+#services {
+    background-color: var(--color-gray-600);
+    padding-block: 88px 120px;
+}
+
+#services header {
+    margin-bottom: 56px;
+}
+
+#services article {
+    padding: 20px;
+    border-radius: 12px;
+    border: solid 2px var(--color-gray-500);
+    h3 {
+        margin-block: 20px 8px;
+    }
+}

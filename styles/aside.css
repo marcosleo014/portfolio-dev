@@ -1,0 +1,46 @@
+.bg-image:has(aside) {
+    background-image: url(../assets/Background_Contacts.png);
+    padding-block: 128px 200px;
+}
+
+aside header {
+    margin-bottom: 48px;
+    p:nth-child(1) {
+        color: var(--color-purple);
+    }
+}
+
+aside li+li {
+    margin-top: 8px;
+}
+
+.card-aside {
+    background-color: var(--color-gray-400);
+    border-radius: 8px;
+    width: 400px;
+    min-width: 200px;
+    padding: 23px 20px;
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    span {
+        flex-grow: 1;
+        font: var(--text-md);
+    }
+    div {
+        width: 20px;
+        height: 20px;
+        background-image: url(../assets/icons/ArrowUpRight.svg);
+        background-size: cover;
+        background-position: center;
+        background-repeat: no-repeat;
+    }
+}
+
+.card-aside:hover {
+    outline: solid 1.5px var(--color-blue);
+    color: var(--color-blue);
+    div {
+        background-image: url(../assets/icons/ArrowUpRight-blue.svg);
+    }
+}

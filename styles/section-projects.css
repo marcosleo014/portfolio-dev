@@ -10,6 +10,7 @@
     width: 330px;
     height: 280px;
     padding: 12px;
+    cursor: pointer;
     h3 {
         margin: 20px 8px 8px;
     }
@@ -23,4 +24,8 @@
     width: 306px;
     object-fit: cover;
     border-radius: 8px;
+}
+
+.card:hover {
+    outline: 1.5px solid var(--color-gray-300);
 }
